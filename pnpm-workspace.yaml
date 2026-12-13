@@ -1,0 +1,13 @@
+packages:
+  - apps/*
+  - packages/*
+
+onlyBuiltDependencies:
+  - argon2
+  - esbuild
+  - '@swc/core'
+  - unrs-resolver
+  - '@parcel/watcher'
+  - lmdb
+  - sqlite-vec
+  - msgpackr-extract
